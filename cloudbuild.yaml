@@ -40,7 +40,7 @@ substitutions:
   _CLOUD_RUN_SERVICE: "version8"
   _GCP_REGION: "asia-northeast1"
   _RAILS_MAX_THREADS: "5"
-  _DB_PORT: "3306"
+  _DB_PORT: ""
   _RAILS_MASTER_KEY: ""
   _DB_HOST: ""
   _DB_NAME: ""
